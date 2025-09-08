@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Memories</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    h2 {
+      margin: 30px 0 10px;
+      color: #e91e63;
+      text-align: center;
+    }
+
+    .slideshow-container {
+      position: relative;
+      width: 80%;
+      max-width: 250px;
+    }
+
+    .slide {
+      display: none;
+      position: absolute;
+      width: 100%;
+      border-radius: 15px;
+      overflow: hidden;
+      animation: fade 1s;
+    }
+
+    @keyframes fade {
+      from {opacity: .3}
+      to {opacity: 1}
+    }
+
+    .slide img {
+      width: 100%;
+      border-radius: 15px;
+    }
+
+    .caption {
+  position: absolute;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  width: 100%;
+  padding: 3px;
+  text-align: center;
+  font-size: 1em;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+/* Show caption on hover */
+.slide:hover .caption {
+  opacity: 1;
+}
+
+
+    .nav-btn {
+      cursor: pointer;
+      position: absolute;
+      top: 45%;
+      width: auto;
+      padding: 10px;
+      margin-top: -22px;
+      color: #fff;
+      font-weight: bold;
+      font-size: 24px;
+      transition: 0.6s ease;
+      border-radius: 0 3px 3px 0;
+      user-select: none;
+      background: rgba(0,0,0,0.4);
+    }
+
+    .prev {
+      left: 0;
+      border-radius: 3px 0 0 3px;
+    }
+
+    .next {
+      right: 0;
+      border-radius: 0 3px 3px 0;
+    }
+
+    .nav-btn:hover {
+      background: rgba(0,0,0,0.8);
+    }
+
+    .from-anu-btn {
+      margin-top: 480px;
+      padding: 10px 20px;
+      background-color: #ff69b4;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      font-size: 1em;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      
+    }
+    .from-anu-btn:hover {
+      background-color: #e91e63;
+    }
+    
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .caption {
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h2>💑 Our Beautiful Memories 💑</h2>
+
+  <div class="slideshow-container">
+    <div class="slide fade">
+      <img src="./image/picture1.png" alt="Photo 1">
+      <div class="caption">Hey remember! This is our first selfie at Kalyani high road</div>
+    </div>
+
+    <div class="slide fade">
+      <img src="./image/picture2.png" alt="Photo 2">
+      <div class="caption">It was our first time going out together to Princep Ghat</div>
+    </div>
+
+    <div class="slide fade">
+      <img src="./image/picture9.png" alt="Photo 3">
+      <div class="caption">Wah what a pose! So you remember this is our collage tarace.</div>
+    </div>
+    <div class="slide fade">
+      <img src="./image/picture4.png" alt="Photo 3">
+      <div class="caption">Watching "Evil Dead Rise" with you,was my first ever visit to a cinema hall</div>
+    </div>
+    <div class="slide fade">
+      <img src="./image/picture5.png" alt="Photo 3">
+      <div class="caption"> Oye remember this..Moments before the stromy fight.. a quite picture in the library</div>
+    </div>
+    <div class="slide fade">
+      <img src="./image/picture6.png" alt="Photo 3">
+      <div class="caption">Going to Dakshineswer mandir..I have nothing more to say..You alrady remember it</div>
+    </div>
+    <div class="slide fade">
+      <img src="./image/picture7.png" alt="Photo 3">
+      <div class="caption">Sonuu it is your 20th birthday..with mee</div>
+    </div>
+    <div class="slide fade">
+      <img src="./image/picture18.png" alt="Photo 3">
+      <div class="caption">This is our first Durga puja..i wish i could spend every puja with you</div>
+    </div>
+    <div class="slide fade">
+      <img src="./image/picture8.png" alt="Photo 3">
+      <div class="caption">Hehehe my birthday..with you</div>
+    </div>
+    
+    <div class="slide fade">
+      <img src="./image/picture10.png" alt="Photo 3">
+      <div class="caption">Our 1 year celebration at Chaknawala </div>
+    </div>
+    <div class="slide fade">
+      <img src="./image/picture11.png" alt="Photo 3">
+      <div class="caption">First time at nandan to watch "Alap"..i think it was good</div>
+    </div>
+    <div class="slide fade">
+      <img src="./image/picture12.png" alt="Photo 3">
+      <div class="caption">After secoend year complete we went Gariyahat.And i brought you the Sunglass Heheee..</div>
+    </div>
+    <div class="slide fade">
+      <img src="./image/picture13.png" alt="Photo 3">
+      <div class="caption">Went Naihai to visit Boroma</div>
+    </div>
+    <div class="slide fade">
+      <img src="./image/picture16.png" alt="Photo 3">
+      <div class="caption">Your 21th Birthday</div>
+    </div>
+    <div class="slide fade">
+      <img src="./image/picture14.png" alt="Photo 3">
+      <div class="caption">Our 2nd Durga puja</div>
+    </div>
+    <div class="slide fade">
+      <img src="./image/picture20.png" alt="Photo 3">
+      <div class="caption">OK Done!!</div>
+    </div>
+   
+    
+
+    <!-- Prev/Next Arrows -->
+    <a class="nav-btn prev" onclick="changeSlide(-1)">❮</a>
+    <a class="nav-btn next" onclick="changeSlide(1)">❯</a>
+  </div>
+
+  <!-- From Anu Button -->
+  <button class="from-anu-btn" onclick="window.location.href='video.html'">Ready for the next surprise>></button>
+
+  
+
+  <script>
+    let slideIndex = 0;
+    const slides = document.getElementsByClassName("slide");
+    showSlide(slideIndex);
+
+    function showSlide(n) {
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      slideIndex = (n + slides.length) % slides.length;
+      slides[slideIndex].style.display = "block";
+    }
+
+    function changeSlide(n) {
+      showSlide(slideIndex + n);
+    }
+  </script>
+
+</body>
+</html>

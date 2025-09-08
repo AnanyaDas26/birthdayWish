@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Touch the Cake</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .balloon {
+      width: 80px;
+      position: absolute;
+      animation: float 4s ease-in forwards;
+      z-index: 10;
+    }
+
+    @keyframes float {
+      0% { bottom: 0; opacity: 0.5; }
+      100% { bottom: 100%; opacity: 1; }
+    }
+
+    .confetti {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background-color: #f50057;
+      animation: fall 3s linear forwards;
+      z-index: 15;
+      opacity: 0.9;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(100vh) rotate(720deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Touch the Cake 🎂</h2>
+    <img id="cake" src="./image/cake.png" alt="cake" onclick="celebrate()" style="width:300px; cursor: pointer;">
+    <div id="balloonContainer"></div>
+    <button onclick="nextPage('slideshow.html')">Next 💌</button>
+  </div>
+
+  <script>
+    function celebrate() {
+      releaseBalloons();
+      releaseConfetti();
+    }
+
+    function releaseBalloons() {
+      const container = document.getElementById('balloonContainer');
+      for (let i = 0; i < 12; i++) {
+        const balloon = document.createElement('img');
+        balloon.src = 'image/baloons.png'; // Add large clear balloon image
+        balloon.className = 'balloon';
+        balloon.style.left = Math.random() * 90 + '%';
+        container.appendChild(balloon);
+      }
+    }
+
+    function releaseConfetti() {
+      for (let i = 0; i < 100; i++) {
+        const confetti = document.createElement("div");
+        confetti.className = "confetti";
+        confetti.style.left = Math.random() * 100 + "vw";
+        confetti.style.top = Math.random() * 30 + "vh";
+        confetti.style.backgroundColor = getRandomColor();
+        confetti.style.animationDuration = (Math.random() * 2 + 2) + "s";
+        document.body.appendChild(confetti);
+
+        setTimeout(() => confetti.remove(), 3000);
+      }
+    }
+
+    function getRandomColor() {
+      const colors = ['#f50057', '#ffeb3b', '#00e676', '#2979ff', '#ff9800', '#e91e63'];
+      return colors[Math.floor(Math.random() * colors.length)];
+    }
+
+    function nextPage(page) {
+      window.location.href = page;
+    }
+
+    // Floating hearts
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.className = "heart";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.bottom = "0px";
+      heart.style.animationDuration = (Math.random() * 2 + 3) + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 5000);
+    }
+
+    setInterval(createHeart, 300);
+  </script>
+
+  <!-- Background Music -->
+  <audio autoplay loop src="./song.mp3"></audio>
+</body>
+</html>
